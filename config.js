@@ -12,6 +12,6 @@
 //  NUNCA pongas aquí la clave "service_role" ni la "secret key".
 // ============================================================
 window.APP_CONFIG = {
-  SUPABASE_URL: '',
-  SUPABASE_ANON_KEY: ''
+  SUPABASE_URL: 'https://fczngsvvizjtdvpblduy.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_Z3Sl6SkDpniexiJbt4TZ7Q_0T8uIf9F'
 };
